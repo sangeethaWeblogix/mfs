@@ -39,7 +39,6 @@ export default function HomeFaq() {
         <div className="hfaq-panel">
           <div className="hfaq-panel-head">
             <h3 className="hfaq-panel-title">{activeLabel}</h3>
-            <span className="hfaq-panel-count">{items.length} questions</span>
           </div>
 
           <div className="hfaq-list">
